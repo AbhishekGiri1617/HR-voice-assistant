@@ -1,0 +1,9 @@
+langchain
+langgraph
+groq
+pydantic
+sounddevice
+scipy
+numpy
+python-dotenv
+openai
